@@ -1,6 +1,6 @@
 cask "oco" do
-  version "2026.03.21"
-  sha256 "4295d1529f7bacce327c8363d70c507841a69ef6dfc96fdf885069ed89ff0c83"
+  version "2026.03.22"
+  sha256 "a936f5dac1dbb2b3304ee4868c58738901f3d911e43fa9fd69a6b354f0701842"
 
   url "https://github.com/rapidrabbit76/omni-cli-overlay/releases/download/v#{version}/OCO-arm64.dmg"
   name "OCO"
